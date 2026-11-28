@@ -466,8 +466,9 @@ def format_filename(
 
 
 def get_app_dir(app_name: str, roaming: bool = True, force_posix: bool = False) -> str:
-    r"""Returns the config folder for the application.  The default behavior
-    is to return whatever is most appropriate for the operating system.
+    r"""Returns the path to the config folder for the application.  The default
+    behavior is to return whatever is most appropriate for the operating system.
+    The folder is not created.
 
     To give you an idea, for an app called ``"Foo Bar"``, something like
     the following folders could be returned:
